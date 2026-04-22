@@ -1,0 +1,9 @@
+# CIFAR-10 数据集和训练过程产物
+data/
+logs/
+checkpoints/
+outputs/
+
+# Python/Jupyter 缓存
+__pycache__/
+.ipynb_checkpoints/
